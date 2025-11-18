@@ -1,0 +1,657 @@
+<html lang="vi"><head>
+  <meta charset="UTF-8">
+  <title>Thiết Kế Thi Công Glamping Vivu 24h</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif; }
+  </style>
+<link id="all-fonts-link-font-geist" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist">.font-geist { font-family: 'Geist', sans-serif !important; }</style><link id="all-fonts-link-font-roboto" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-roboto">.font-roboto { font-family: 'Roboto', sans-serif !important; }</style><link id="all-fonts-link-font-montserrat" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-montserrat">.font-montserrat { font-family: 'Montserrat', sans-serif !important; }</style><link id="all-fonts-link-font-poppins" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-poppins">.font-poppins { font-family: 'Poppins', sans-serif !important; }</style><link id="all-fonts-link-font-playfair" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;900&amp;display=swap"><style id="all-fonts-style-font-playfair">.font-playfair { font-family: 'Playfair Display', serif !important; }</style><link id="all-fonts-link-font-instrument-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:wght@400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-instrument-serif">.font-instrument-serif { font-family: 'Instrument Serif', serif !important; }</style><link id="all-fonts-link-font-merriweather" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700;900&amp;display=swap"><style id="all-fonts-style-font-merriweather">.font-merriweather { font-family: 'Merriweather', serif !important; }</style><link id="all-fonts-link-font-bricolage" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-bricolage">.font-bricolage { font-family: 'Bricolage Grotesque', sans-serif !important; }</style><link id="all-fonts-link-font-jakarta" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-jakarta">.font-jakarta { font-family: 'Plus Jakarta Sans', sans-serif !important; }</style><link id="all-fonts-link-font-manrope" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-manrope">.font-manrope { font-family: 'Manrope', sans-serif !important; }</style><link id="all-fonts-link-font-space-grotesk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-space-grotesk">.font-space-grotesk { font-family: 'Space Grotesk', sans-serif !important; }</style><link id="all-fonts-link-font-work-sans" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-work-sans">.font-work-sans { font-family: 'Work Sans', sans-serif !important; }</style><link id="all-fonts-link-font-pt-serif" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Serif:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-pt-serif">.font-pt-serif { font-family: 'PT Serif', serif !important; }</style><link id="all-fonts-link-font-geist-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-geist-mono">.font-geist-mono { font-family: 'Geist Mono', monospace !important; }</style><link id="all-fonts-link-font-space-mono" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&amp;display=swap"><style id="all-fonts-style-font-space-mono">.font-space-mono { font-family: 'Space Mono', monospace !important; }</style><link id="all-fonts-link-font-quicksand" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&amp;display=swap"><style id="all-fonts-style-font-quicksand">.font-quicksand { font-family: 'Quicksand', sans-serif !important; }</style><link id="all-fonts-link-font-nunito" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&amp;display=swap"><style id="all-fonts-style-font-nunito">.font-nunito { font-family: 'Nunito', sans-serif !important; }</style></head>
+<body class="antialiased bg-slate-50 text-slate-900">
+  <div class="min-h-screen flex flex-col">
+    <header class="border-b bg-gradient-to-b backdrop-blur border-slate-200 from-slate-50/90 via-slate-50 to-slate-50/90">
+      <div class="flex gap-4 sm:px-6 max-w-6xl mr-auto ml-auto pt-4 pr-4 pb-4 pl-4 gap-x-4 gap-y-4 items-center justify-between">
+  <a href="/" class="flex items-center gap-2">
+    <div class="rounded-full border border-emerald-500/40 w-9 h-9 flex items-center justify-center shadow-lg shadow-emerald-500/20 bg-emerald-600/10">
+      <span class="text-lg font-semibold tracking-tight text-emerald-600">V</span>
+    </div>
+    <div class="flex flex-col">
+      <span class="font-medium tracking-tight text-sm sm:text-base">Vivu 24h Glamping</span>
+      <span class="text-[11px] sm:text-[12px] text-slate-600">Thiết kế · Thi công · Vận hành mô hình trải nghiệm</span>
+    </div>
+  </a>
+  <div class="flex items-center gap-3 sm:gap-4">
+    <a href="tel:0988123456" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-full border border-emerald-500/40 bg-emerald-500/5 text-xs font-medium hover:bg-emerald-500/15 transition text-emerald-700 hover:border-emerald-600">
+      <span class="inline-flex h-5 w-5 items-center justify-center rounded-full bg-emerald-500/20 text-[11px]">📞</span>
+      <span class="">Hotline: 0988 123 456</span>
+    </a>
+    <div class="flex items-center gap-2 text-slate-600">
+      <a href="#" aria-label="Zalo" class="h-8 w-8 rounded-full bg-sky-500/10 border border-sky-500/40 flex items-center justify-center text-[13px] hover:bg-sky-500/20 transition hover:text-sky-800">Z</a>
+      <a href="#" aria-label="Facebook Messenger" class="h-8 w-8 rounded-full bg-blue-500/10 border border-blue-500/40 flex items-center justify-center text-[13px] hover:bg-blue-500/20 transition hover:text-blue-800">✉</a>
+    </div>
+    <a href="#form-tu-van" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500 text-xs sm:text-sm font-medium shadow-lg shadow-emerald-500/30 transition text-slate-50 hover:bg-emerald-600">
+      <span class="">Nhận tư vấn miễn phí</span>
+    </a>
+  </div>
+</div>
+      <nav class="border-t border-slate-200/80">
+        <div class="sm:px-6 flex text-[13px] sm:text-sm max-w-6xl mr-auto ml-auto pt-2 pr-4 pb-2 pl-4 items-center justify-between">
+          <div class="flex flex-wrap gap-x-4 gap-y-1 text-slate-700">
+  <a href="#tin-noi-bat" class="transition hover:text-emerald-700">Tin nổi bật</a>
+  <a href="#giai-phap-sme" class="transition hover:text-emerald-700">Giải pháp cho SME</a>
+  <a href="#goi-dich-vu" class="transition hover:text-emerald-700">Gói thiết kế &amp; thi công</a>
+  <a href="#du-an" class="transition hover:text-emerald-700">Dự án đã triển khai</a>
+  <a href="#blog" class="transition hover:text-emerald-700">Blog &amp; xu hướng</a>
+</div>
+          <div class="hidden sm:flex items-center gap-2 text-[12px] text-slate-600">
+            <span class="inline-flex h-2 w-2 rounded-full mr-1 bg-emerald-600"></span>
+            <span class="">Còn lịch triển khai trong Q4/2025 • Ưu đãi lên đến 30%</span>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <section class="border-b bg-[radial-gradient(circle_at_top,_#0f172acc,_#020617_65%)] border-slate-200">
+        <div class="sm:px-6 sm:py-16 lg:py-20 grid lg:grid-cols-2 lg:gap-16 max-w-6xl mr-auto ml-auto pt-10 pr-4 pb-10 pl-4 gap-x-10 gap-y-10 items-center">
+          <div class="">
+            <div class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 px-3 py-1 text-[11px] mb-4 bg-slate-100/80 text-slate-700">
+              <span class="h-1.5 w-1.5 rounded-full bg-emerald-600"></span>
+              <span class="">Thiết kế – thi công trọn gói • Đồng hành từ concept đến vận hành</span>
+            </div>
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-medium tracking-tight mb-4">
+              Biến <span class="text-emerald-600">Glamping &amp; Camping</span> thành mô hình kinh doanh
+              <span class="underline decoration-emerald-500/60 decoration-2 underline-offset-4">sinh lời bền vững</span>
+            </h1>
+            <p class="sm:text-lg leading-relaxed text-base mb-5 text-slate-700">
+              Vivu 24h giúp chủ đầu tư SME thiết kế concept, tối ưu chi phí đầu tư, thi công chuẩn kỹ thuật và xây dựng lộ trình vận hành –
+              marketing – bán phòng để thu hồi vốn sớm, hạn chế rủi ro “làm xong không có khách”.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 mb-6">
+              <a href="#form-tu-van" class="inline-flex items-center justify-center px-4 py-2.5 rounded-full bg-emerald-500 text-sm font-medium shadow-lg shadow-emerald-500/30 transition text-slate-50 hover:bg-emerald-600">
+                Nhận proposal &amp; báo giá chi tiết
+              </a>
+              <a href="#du-an" class="inline-flex items-center justify-center px-4 py-2.5 rounded-full border text-sm transition border-slate-300 text-slate-800 hover:border-emerald-600/70 hover:text-emerald-800">
+                Xem các dự án đã triển khai
+              </a>
+            </div>
+            <div class="grid grid-cols-3 gap-4 text-xs sm:text-sm text-slate-700">
+              <div class="border rounded-xl px-3 py-3 border-slate-200 bg-slate-100/40">
+                <div class="text-base sm:text-lg font-medium text-emerald-600">50+</div>
+                <div class="">Dự án glamping / campsite / homestay</div>
+              </div>
+              <div class="border rounded-xl px-3 py-3 border-slate-200 bg-slate-100/40">
+                <div class="text-base sm:text-lg font-medium text-emerald-600">8+ năm</div>
+                <div class="">Kinh nghiệm triển khai du lịch trải nghiệm</div>
+              </div>
+              <div class="border rounded-xl px-3 py-3 border-slate-200 bg-slate-100/40">
+                <div class="text-base sm:text-lg font-medium text-emerald-600">30–50%</div>
+                <div class="">Tối ưu chi phí đầu tư cho chủ SME</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-4">
+            <article id="tin-noi-bat" class="relative overflow-hidden rounded-2xl border shadow-xl border-slate-200 bg-slate-100/60 shadow-white/40">
+              <div class="absolute inset-0 bg-gradient-to-t to-transparent pointer-events-none from-slate-50 via-slate-50/10"></div>
+              <img src="https://images.pexels.com/photos/1128797/pexels-photo-1128797.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Glamping bên hồ với ánh đèn vàng ấm áp" class="sm:h-64 w-full h-56 object-cover" loading="lazy">
+              <div class="absolute top-3 left-3 flex gap-2">
+                <span class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] text-emerald- border border-emerald-500/40 bg-white/60">Case study</span>
+                <span class="inline-flex items-center rounded-full px-2 py-0.5 text-[11px] border bg-white/60 text-slate-800 border-slate-300">ROI 18 tháng</span>
+              </div>
+              <div class="relative px-4 sm:px-5 pb-4 sm:pb-5 pt-3">
+                <h2 class="text-base sm:text-lg font-medium mb-2 transition hover:text-emerald-700">
+                  Glamping bên hồ 5.000m²: Cách một chủ đầu tư SME thu hồi vốn chỉ sau 18 tháng
+                </h2>
+                <p class="text-xs sm:text-sm mb-3 line-clamp-3 text-slate-700">
+                  Từ một khu đất bỏ trống, chủ đầu tư F&amp;B đã biến thành tổ hợp glamping – coffee – BBQ ngoài trời.
+                  Câu chuyện tối ưu ngân sách dưới 1,5 tỷ, vận hành lean và hút khách cuối tuần liên tục full phòng...
+                </p>
+                <div class="flex items-center justify-between text-[11px] text-slate-600">
+                  <div class="flex items-center gap-3">
+                    <span>Đăng ngày 12/11/2025</span>
+                    <span class="h-1 w-1 rounded-full bg-slate-500"></span>
+                    <span>8 phút đọc</span>
+                  </div>
+                  <button class="inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                    <span>Đọc case study</span>
+                    <span>→</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <div class="grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+              <div class="rounded-xl border px-3 py-3 border-slate-200 bg-slate-100/70">
+                <div class="font-medium mb-1 text-slate-900">Từ đất trống đến vận hành</div>
+                <p class="text-slate-700">
+                  Tư vấn chọn mô hình, phân khúc khách, định vị thương hiệu, dòng tiền và lộ trình phát triển.
+                </p>
+              </div>
+              <div class="rounded-xl border px-3 py-3 border-slate-200 bg-slate-100/70">
+                <div class="font-medium mb-1 text-slate-900">Thiết kế tối ưu chi phí</div>
+                <p class="text-slate-700">
+                  Áp dụng vật liệu phù hợp khí hậu Việt Nam, tối ưu thi công nhưng vẫn giữ trải nghiệm “wow”.
+                </p>
+              </div>
+              <div class="rounded-xl border px-3 py-3 border-slate-200 bg-slate-100/70">
+                <div class="font-medium mb-1 text-slate-900">Đồng hành vận hành &amp; marketing</div>
+                <p class="text-slate-700">
+                  Kịch bản khai trương, booking online, KOL/creator, xây kênh fanpage – TikTok – OTA.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="giai-phap-sme" class="border-b border-slate-200 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div class="">
+              <h2 class="text-xl sm:text-2xl font-medium tracking-tight mb-2">Giải pháp trọn gói cho chủ đầu tư SME</h2>
+              <p class="text-base max-w-2xl text-slate-700">
+                Không chỉ là dựng lều hay decor đẹp. Vivu 24h thiết kế mô hình kinh doanh “đủ nhỏ để thử nghiệm, đủ bài bản để mở rộng”
+                cho từng quỹ đất và ngân sách.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 text-[11px] sm:text-xs text-slate-600">
+              <span class="inline-flex h-2 w-2 rounded-full bg-emerald-600"></span>
+              <span>Chuyên cho ngân sách 300 triệu – 3 tỷ</span>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <article class="group rounded-2xl border p-4 sm:p-5 flex flex-col h-full border-slate-200 bg-slate-100/60">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-medium text-sm sm:text-base">Tư vấn tiền khả thi &amp; concept</h3>
+                <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-800">Bước 1</span>
+              </div>
+              <p class="text-xs sm:text-sm mb-3 text-slate-700">
+                Phân tích quỹ đất, giao thông, đối thủ xung quanh, insight khách hàng, ngân sách &amp; kỳ vọng hoàn vốn để đề xuất mô hình phù hợp nhất              </p>
+              <ul class="space-y-1.5 text-[11px] sm:text-xs mb-4 text-slate-700">
+                <li>• Khảo sát hiện trạng online hoặc trực tiếp</li>
+                <li>• Phác thảo concept trải nghiệm &amp; zoning chức năng</li>
+                <li>• Ước tính tổng mức đầu tư &amp; dòng tiền</li>
+              </ul>
+              <button class="mt-auto inline-flex items-center gap-1 text-[11px] group-hover:text-emerald-200 text-emerald-700">
+                <span>Tải mẫu report tiền khả thi</span>
+                <span>↓</span>
+              </button>
+            </article>
+
+            <article class="group rounded-2xl border p-4 sm:p-5 flex flex-col h-full border-slate-200 bg-slate-100/60">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-medium text-sm sm:text-base">Thiết kế 3D – kỹ thuật – trải nghiệm</h3>
+                <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-800">Bước 2</span>
+              </div>
+              <p class="text-xs sm:text-sm mb-3 text-slate-700">
+                Bộ hồ sơ thiết kế đầy đủ: mặt bằng, kiến trúc, cảnh quan, nội thất, điện – nước, ánh sáng, lối đi &amp; trải nghiệm khách.
+              </p>
+              <ul class="space-y-1.5 text-[11px] sm:text-xs mb-4 text-slate-700">
+                <li class="">• Concept board &amp; phối cảnh 3D</li>
+                <li class="">• Bản vẽ kỹ thuật + khối lượng dự toán</li>
+                <li class="">• Flow trải nghiệm &amp; điểm “check-in” bắt trend</li>
+              </ul>
+              <button class="mt-auto inline-flex items-center gap-1 text-[11px] group-hover:text-emerald-200 text-emerald-700">
+                <span>Xem demo bộ hồ sơ thiết kế</span>
+                <span>→</span>
+              </button>
+            </article>
+
+            <article class="group rounded-2xl border p-4 sm:p-5 flex flex-col h-full border-slate-200 bg-slate-100/60">
+              <div class="flex items-center justify-between mb-3">
+                <h3 class="font-medium text-sm sm:text-base">Thi công – set up vận hành &amp; marketing</h3>
+                <span class="text-[11px] px-2 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/40 text-emerald-800">Bước 3</span>
+              </div>
+              <p class="text-xs sm:text-sm mb-3 text-slate-700">
+                Đội ngũ thi công chuyên glamping/camping, kèm checklist set up vận hành chi tiết để bạn sẵn sàng đón khách.
+              </p>
+              <ul class="space-y-1.5 text-[11px] sm:text-xs mb-4 text-slate-700">
+                <li>• Thi công trọn gói hoặc giám sát cho đội địa</li>
+                <li>• Quy trình vận hành, đào tạo nhân sự cốt lõi</li>
+                <li>• Kế hoạch marketing 3–6 tháng đầu khai trương</li>
+              </ul>
+              <button class="mt-auto inline-flex items-center gap-1 text-[11px] group-hover:text-emerald-200 text-emerald-700">
+                <span>Nhận triển khai mẫu</span>
+                <span>→</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="goi-dich-vu" class="border-b border-slate-200 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div class="">
+              <h2 class="text-xl sm:text-2xl font-medium tracking-tight mb-2">Gói thiết kế &amp; thi công linh hoạt</h2>
+              <p class="text-base max-w-2xl text-slate-700">
+                Tuỳ ngân sách và mức độ hoàn thiện, bạn có thể chọn từng gói riêng lẻ hoặc trọn bộ để được tối ưu chi phí.
+              </p>
+            </div>
+            <div class="text-[11px] sm:text-xs text-slate-600">
+              <span class="font-medium text-emerald-700">* Giá tham khảo</span> – Vui lòng để lại thông tin để nhận báo giá chính xác cho quỹ đất của bạn.
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <article class="relative rounded-2xl border p-4 sm:p-5 flex flex-col border-slate-200 bg-slate-100/70">
+              <div class="text-xs font-medium mb-1 text-slate-600">Gói</div>
+              <h3 class="text-sm sm:text-base font-medium mb-2">Concept / Thiết kế cơ bản</h3>
+              <div class="flex items-baseline gap-1 mb-2">
+                <span class="text-lg font-medium text-emerald-600">Từ 25 triệu</span>
+                <span class="text-[11px] text-slate-600">/ dự án</span>
+              </div>
+              <p class="text-xs sm:text-sm mb-3 text-slate-700">
+                Phù hợp với chủ đầu tư đã có đội thi công, cần một bộ concept &amp; bản vẽ rõ ràng để triển khai.
+              </p>
+              <ul class="text-[11px] sm:text-xs space-y-1.5 mb-4 text-slate-700">
+                <li>• Khảo sát online / offline</li>
+                <li>• Concept tổng thể &amp; zoning mặt bằng</li>
+                <li>• Phối cảnh 3D chính + gợi ý vật liệu</li>
+                
+              </ul>
+              <button class="mt-auto inline-flex items-center justify-center rounded-full border px-3 py-2 text-[11px] sm:text-xs transition border-slate-300 text-slate-900 hover:border-emerald-600/80 hover:text-emerald-800">
+                Yêu cầu báo giá chi tiết
+              </button>
+            </article>
+
+            <article class="relative rounded-2xl border border-emerald-500/70 bg-gradient-to-b from-emerald-500/10 p-4 sm:p-5 flex flex-col shadow-lg shadow-emerald-500/25 via-slate-100/80 to-slate-50">
+              <div class="absolute -top-3 right-3 px-2 py-0.5 rounded-full bg-emerald-500 text-[11px] font-medium shadow-md text-slate-50">
+                Phổ biến
+              </div>
+              <div class="text-xs font-medium mb-1 text-slate-700">Gói</div>
+              <h3 class="text-sm sm:text-base font-medium mb-2">Thiết kế chi tiết + Thi công phần thô</h3>
+              <div class="flex items-baseline gap-1 mb-2">
+                <span class="text-lg font-medium text-emerald-600">Từ 350 triệu</span>
+                <span class="text-[11px] text-slate-700">/ 5–10 lều</span>
+              </div>
+              <p class="text-xs sm:text-sm mb-3 text-slate-800">
+                Gói dành cho chủ đầu tư muốn kiểm soát chất lượng thi công và thời gian hoàn thành dự án.
+              </p>
+              <ul class="text-[11px] sm:text-xs space-y-1.5 mb-4 text-slate-900">
+                <li class="">• Toàn bộ hạng mục gói Concept</li>
+                <li class="">• Hồ sơ kỹ thuật chi tiết, khối lượng dự toán</li>
+                <li class="">• Thi công phần thô &amp; hạ tầng chính</li>
+                
+              </ul>
+              <button class="mt-auto inline-flex items-center justify-center rounded-full bg-emerald-500 px-3 py-2 text-[11px] sm:text-xs font-medium transition text-slate-50 hover:bg-emerald-600">
+                Đặt lịch tư vấn gói Standard
+              </button>
+            </article>
+
+            <article class="relative rounded-2xl border p-4 sm:p-5 flex flex-col border-slate-200 bg-slate-100/70">
+              <div class="text-xs font-medium mb-1 text-slate-600">Gói</div>
+              <h3 class="text-sm sm:text-base font-medium mb-2">Trọn gói A–Z (thiết kế, thi công, marketing)</h3>
+              <div class="flex items-baseline gap-1 mb-2">
+                <span class="text-lg font-medium text-emerald-600">Từ 850 triệu</span>
+                <span class="text-[11px] text-slate-600">/ mô hình 10–20 lều</span>
+              </div>
+              <p class="text-xs sm:text-sm mb-3 text-slate-700">
+                Bạn chỉ cần chuẩn bị quỹ đất và ngân sách. Phần còn lại Vivu 24h cùng bạn triển khai đến khi đón những lượt khách đầu tiên.
+              </p>
+              <ul class="text-[11px] sm:text-xs space-y-1.5 mb-4 text-slate-700">
+                <li>• Toàn bộ hạng mục gói Standard</li>
+                <li>• Setup nội thất, decor, F&amp;B tối thiểu</li>
+                <li>• Xây dựng thương hiệu, fanpage, kênh booking</li>
+                
+              </ul>
+              <button class="mt-auto inline-flex items-center justify-center rounded-full border border-emerald-500/70 px-3 py-2 text-[11px] sm:text-xs hover:bg-emerald-500/10 transition text-emerald-700">
+                Nhận proposal riêng cho dự án của bạn
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="du-an" class="border-b border-slate-200 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div class="">
+              <h2 class="text-xl sm:text-2xl font-medium tracking-tight mb-2">Dự án tiêu biểu</h2>
+              <p class="text-base max-w-2xl text-slate-700">
+                Một vài dự án Vivu 24h đã đồng hành cùng chủ đầu tư SME ở Đà Lạt, Mộc Châu, Đà Nẵng, Bình Định, Ninh Bình...
+              </p>
+            </div>
+            <a href="#form-tu-van" class="text-[11px] sm:text-xs text-emerald-700 hover:text-emerald-800">
+              Gửi bản vẽ quỹ đất để được demo concept miễn phí →
+            </a>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <article class="group rounded-2xl border overflow-hidden flex flex-col border-slate-200 bg-slate-100/60">
+              <div class="relative h-40 sm:h-44 overflow-hidden">
+                <img src="https://images.pexels.com/photos/1687845/pexels-photo-1687845.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Glamping bên hồ, ánh đèn vàng" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t to-transparent from-white/60 via-white/10"></div>
+                <div class="absolute bottom-2 left-3 flex items-center gap-2 text-[11px] text-slate-900">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full border bg-white/60 border-slate-300/70">Hồ tự nhiên</span>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full border border-emerald-500/50 bg-white/60 text-emerald-800">ROI 18 tháng</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 flex flex-col flex-1">
+                <h3 class="text-sm sm:text-base font-medium mb-1 group-hover:text-emerald-300 transition">
+                  Lakeside Glamping Retreat – 5.000m² • Tây Nguyên
+                </h3>
+                <p class="text-[11px] sm:text-xs mb-3 text-slate-700">
+                  Mô hình glamping kết hợp coffee view hồ, khu BBQ và hoạt động chèo SUP. Tập trung vào khách gia đình &amp; nhóm bạn 25–35 tuổi.
+                </p>
+                <ul class="text-[11px] space-y-1 mb-3 text-slate-600">
+                  <li>• 12 lều glamping, 1 khu nhà chung &amp; khu vệ sinh khép kín</li>
+                  <li>• Tổng mức đầu tư ~1,8 tỷ, tỉ lệ lấp phòng cuối tuần 80–90%</li>
+                </ul>
+                <button class="mt-auto text-[11px] inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                  Xem layout &amp; concept chi tiết →
+                </button>
+              </div>
+            </article>
+
+            <article class="group rounded-2xl border overflow-hidden flex flex-col border-slate-200 bg-slate-100/60">
+              <div class="relative h-40 sm:h-44 overflow-hidden">
+                <img src="https://images.pexels.com/photos/1687848/pexels-photo-1687848.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Glamping trên đồi thông" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t to-transparent from-white/60 via-white/10"></div>
+                <div class="absolute bottom-2 left-3 flex items-center gap-2 text-[11px] text-slate-900">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full border bg-white/60 border-slate-300/70">Đồi thông</span>
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full border border-sky-500/60 bg-white/60 text-sky-800">Tập khách cặp đôi</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 flex flex-col flex-1">
+                <h3 class="sm:text-base group-hover:text-emerald-300 transition text-sm font-medium mb-1">
+                  Romantic Hill Glamp – 3.000m² • Đà Lạt
+                </h3>
+                <p class="text-[11px] sm:text-xs mb-3 text-slate-700">
+                  Không gian riêng tư, nhiều góc “sống ảo”, dịch vụ setup picnic, cầu hôn, sinh nhật, honeymoon.
+                </p>
+                <ul class="text-[11px] space-y-1 mb-3 text-slate-600">
+                  <li>• 8 lều view đồi, 2 bungalow gỗ</li>
+                  <li>• Tỷ lệ khách quay lại ~35%, doanh thu dịch vụ add-on chiếm 40%</li>
+                </ul>
+                <button class="mt-auto text-[11px] inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                  Xem concept branding &amp; chiến lược giá →
+                </button>
+              </div>
+            </article>
+
+            <article class="group rounded-2xl border overflow-hidden flex flex-col border-slate-200 bg-slate-100/60">
+              <div class="relative h-40 sm:h-44 overflow-hidden">
+                <img src="https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Khu camping gia đình" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t to-transparent from-white/55 via-white/10"></div>
+                <div class="absolute bottom-2 left-3 flex items-center gap-2 text-[11px] text-slate-900">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-full border bg-white/60 border-amber-600/70 text-amber-800">Gia đình &amp; trẻ em</span>
+                </div>
+              </div>
+              <div class="p-4 sm:p-5 flex flex-col flex-1">
+                <h3 class="text-sm sm:text-base font-medium mb-1 group-hover:text-emerald-300 transition">
+                  Family Camp Park – 1,5ha • Đồng sông Hồng
+                </h3>
+                <p class="text-[11px] sm:text-xs mb-3 text-slate-700">
+                  Tận dụng đất nông nghiệp làm khu cắm trại ngày cuối tuần cho gia đình, trường học và doanh nghiệp.
+                </p>
+                <ul class="text-[11px] space-y-1 mb-3 text-slate-600">
+                  <li>• Khu chơi trẻ em, vườn rau, khu trại kỹ năng</li>
+                  <li>• Hợp tác với trường học &amp; công ty tổ chức team building</li>
+                </ul>
+                <button class="mt-auto text-[11px] inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                  Xem phương án tận dụng đất nông nghiệp →
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="blog" class="border-b border-slate-200 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
+            <div>
+              <h2 class="text-xl sm:text-2xl font-medium tracking-tight mb-2">Tin tức &amp; góc nhìn từ Vivu 24h</h2>
+              <p class="text-base max-w-2xl text-slate-700">
+                Cập nhật xu hướng glamping, camping, homestay, farmstay, các case study thực tế &amp; checklist dành cho chủ đầu tư SME.
+              </p>
+            </div>
+            <a href="#" class="text-[11px] sm:text-xs text-emerald-700 hover:text-emerald-800">
+              Xem tất cả bài viết →
+            </a>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-5">
+            <article class="group rounded-2xl border overflow-hidden flex flex-col border-slate-200 bg-slate-100/60">
+              <a href="#" class="relative h-36 overflow-hidden block">
+                <img src="https://hoirqrkdgbmvpwutwuwj.supabase.co/storage/v1/object/public/assets/assets/917d6f93-fb36-439a-8c48-884b67b35381_1600w.jpg" alt="Lều glamping buổi tối" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t to-transparent from-white/70 via-white/5"></div>
+                <span class="absolute bottom-2 left-3 px-2 py-0.5 rounded-full text-[11px] border bg-white/70 text-emerald-800 border-emerald-600/60">Chiến lược</span>
+              </a>
+              <div class="p-4 sm:p-5 flex flex-col flex-1">
+                <h3 class="text-sm sm:text-base font-medium mb-1 group-hover:text-emerald-300 transition">
+                  7 sai lầm khiến mô hình glamping khó hoàn vốn – và cách Vivu 24h giúp chủ đầu tư tránh chúng
+                </h3>
+                <p class="text-[11px] sm:text-xs mb-3 line-clamp-3 text-slate-700">
+                  Chọn sai tệp khách, đầu tư quá tay vào decor nhưng bỏ qua trải nghiệm lõi, định giá phòng theo cảm tính...
+                  Đây là những lỗi phổ biến khiến nhiều dự án glamping “đẹp trên ảnh nhưng ế khách”.
+                </p>
+                <div class="flex items-center justify-between text-[11px] mt-auto text-slate-600">
+                  <span>9 phút đọc</span>
+                  <button class="inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                    Đọc bài viết →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="group rounded-2xl border overflow-hidden flex flex-col border-slate-200 bg-slate-100/60">
+              <a href="#" class="relative h-36 overflow-hidden block">
+                <img src="https://images.pexels.com/photos/712897/pexels-photo-712897.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Bản vẽ glamping" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t to-transparent from-white/70 via-white/5"></div>
+                <span class="absolute bottom-2 left-3 px-2 py-0.5 rounded-full text-[11px] border bg-white/70 text-sky-800 border-sky-600/60">Checklist</span>
+              </a>
+              <div class="p-4 sm:p-5 flex flex-col flex-1">
+                <h3 class="text-sm sm:text-base font-medium mb-1 group-hover:text-emerald-300 transition">
+                  Checklist 25 hạng mục cần chuẩn bị trước khi khởi công khu glamping đầu tiên
+                </h3>
+                <p class="text-[11px] sm:text-xs mb-3 line-clamp-3 text-slate-700">
+                  Từ pháp lý, điện – nước, phòng cháy chữa cháy, vật liệu, nhân sự, quy trình vận hành… tất cả được tổng hợp
+                  trong một checklist để bạn không bỏ sót chi tiết quan trọng.
+                </p>
+                <div class="flex items-center justify-between text-[11px] mt-auto text-slate-600">
+                  <span>6 phút đọc</span>
+                  <button class="inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                    Xem checklist →
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="group rounded-2xl border overflow-hidden flex flex-col border-slate-200 bg-slate-100/60">
+              <a href="#" class="relative h-36 overflow-hidden block">
+                <img src="https://images.pexels.com/photos/1061640/pexels-photo-1061640.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Camping gia đình" class="w-full h-full object-cover group-hover:scale-[1.05] transition-transform duration-500" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t to-transparent from-white/70 via-white/5"></div>
+                <span class="absolute bottom-2 left-3 px-2 py-0.5 rounded-full text-[11px] border bg-white/70 text-amber-800 border-amber-600/70">Thực chiến</span>
+              </a>
+              <div class="p-4 sm:p-5 flex flex-col flex-1">
+                <h3 class="text-sm sm:text-base font-medium mb-1 group-hover:text-emerald-300 transition">
+                  Từ quán cafe sân vườn thành tổ hợp camping cuối tuần – case study cho chủ F&amp;B
+                </h3>
+                <p class="text-[11px] sm:text-xs mb-3 line-clamp-3 text-slate-700">
+                  Nếu bạn đã có quán cafe sân vườn hoặc farmstay nhỏ, việc mở rộng thêm khu camping/glamping có thể giúp tăng
+                  doanh thu 30–70% mà không cần thuê thêm mặt bằng mới.
+                </p>
+                <div class="flex items-center justify-between text-[11px] mt-auto text-slate-600">
+                  <span>7 phút đọc</span>
+                  <button class="inline-flex items-center gap-1 text-emerald-700 hover:text-emerald-800">
+                    Đọc case study →
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="form-tu-van" class="border-b bg-gradient-to-b border-slate-200 from-slate-50 via-slate-50 to-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 sm:py-14">
+          <div class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start">
+            <div class="">
+              <h2 class="text-xl sm:text-2xl font-medium tracking-tight mb-3">Nhận tư vấn &amp; proposal miễn phí cho dự án của bạn</h2>
+              <p class="text-base mb-4 text-slate-700">
+                Hãy chia sẻ nhanh về quỹ đất, ngân sách dự kiến &amp; mô hình bạn đang nghĩ tới. Vivu 24h sẽ gửi lại bạn bản proposal
+                khung trong 24–48h làm việc.
+              </p>
+              <ul class="space-y-2 text-base mb-4 text-slate-700">
+                <li>• Phù hợp với quỹ đất từ 1.000m² trở lên (đồi núi, ven sông hồ, ngoại ô thành phố…)</li>
+                <li>• Ngân sách tối thiểu khuyến nghị từ 300 triệu</li>
+                <li>• Ưu tiên chủ đầu tư có thể triển khai trong 3–12 tháng tới</li>
+              </ul>
+              <div class="rounded-xl border border-emerald-500/40 bg-emerald-500/5 px-4 py-3 text-[11px] sm:text-xs text-emerald-900">
+                <div class="font-medium mb-1">Bonus khi đăng ký proposal trong tháng này:</div>
+                <ul class="space-y-1">
+                  <li class="">• File checklist chuẩn bị pháp lý &amp; kỹ thuật cơ bản cho khu glamping/camping</li>
+                  <li class="">• 01 buổi call 30 phút trao đổi trực tiếp với đội ngũ Vivu 24h</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="rounded-2xl border p-4 sm:p-5 shadow-xl border-slate-200 bg-slate-100/70 shadow-white/40">
+              <form class="space-y-4">
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div class="">
+                    <label for="name" ="block="" text-xs="" font-medium="" text-slate-200="" mb-1"="">Họ và tên *</label>
+                    <input id="name" name="name" type="text" required="" class="w-full rounded-lg border px-3 py-2 text-sm placeholder-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 border-slate-300 bg-slate-50/70 text-slate-900" placeholder="Nguyễn Văn A">
+                  </div>
+                  <div>
+                    <label for="phone" class="block text-xs font-medium mb-1 text-slate-800">Số điện thoại *</label>
+                    <input id="phone" name="phone" type="tel" required="" class="w-full rounded-lg border px-3 py-2 text-sm placeholder-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 border-slate-300 bg-slate-50/70 text-slate-900" placeholder="0988 xxx xxx">
+                  </div>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-4">
+                  <div class="">
+                    <label for="location" class="block text-xs font-medium mb-1 text-slate-800">Khu vực / Tỉnh thành</label>
+                    <input id="" name="location" type="text" class="w-full rounded-lg border px-3 py-2 text-sm placeholder-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 border-slate-300 bg-slate-50/70 text-slate-900" placeholder="VD: Đà Lạt, Mộc Châu...">
+                  </div>
+                  <div>
+                    <label for="budget" class="block text-xs font-medium mb-1 text-slate-800">Ngân sách dự kiến</label>
+                    <select id="budget" name="budget" class="w-full rounded-lg border px-3 py-2 text-sm focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 border-slate-300 bg-slate-50/70 text-slate-900">
+                      <option value="">Chọn khoảng ngân sách</option>
+                      <option>Dưới 500 triệu</option>
+                      <option>500 triệu – 1 tỷ</option>
+                      <option>1 – 2 tỷ</option>
+                      <option>Trên 2 tỷ</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="">
+                  <label for="land-area" class="block text-xs font-medium mb-1 text-slate-800">Diện tích quỹ đất (ước tính)</label>
+                  <input id="land-area" name="land-area" type="text" class="w-full rounded-lg border px-3 py-2 text-sm placeholder-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 border-slate-300 bg-slate-50/70 text-slate-900" placeholder="VD: 3.000m², 1ha...">
+                </div>
+
+                <div class="">
+                  <label class="block text-xs font-medium mb-1 text-slate-800">Mô hình quan tâm</label>
+                  <div class="grid sm:grid-cols-2 gap-2 text-[11px]">
+                    <label class="inline-flex items-center gap-2 rounded-lg border px-3 py-2 cursor-pointer border-slate-300 bg-slate-50/70 hover:border-emerald-600/70">
+                      <input type="checkbox" name="model" value="glamping" class="h-3 w-3 rounded text-emerald-500 focus:ring-emerald-500 border-slate-400 bg-slate-100">
+                      <span>Glamping cao cấp</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 rounded-lg border px-3 py-2 cursor-pointer border-slate-300 bg-slate-50/70 hover:border-emerald-600/70">
+                      <input type="checkbox" name="model" value="camping" class="h-3 w-3 rounded text-emerald-500 focus:ring-emerald-500 border-slate-400 bg-slate-100">
+                      <span>Camping trải nghiệm</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 rounded-lg border px-3 py-2 cursor-pointer border-slate-300 bg-slate-50/70 hover:border-emerald-600/70">
+                      <input type="checkbox" name="model" value="homestay" class="h-3 w-3 rounded text-emerald-500 focus:ring-emerald-500 border-slate-400 bg-slate-100">
+                      <span>Homestay / Bungalow</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 rounded-lg border px-3 py-2 cursor-pointer border-slate-300 bg-slate-50/70 hover:border-emerald-600/70">
+                      <input type="checkbox" name="model" value="farmstay" class="h-3 w-3 rounded text-emerald-500 focus:ring-emerald-500 border-slate-400 bg-slate-100">
+                      <span class="">Farmstay / Du lịch nông nghiệp</span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="">
+                  <label for="message" class="block text-xs font-medium mb-1 text-slate-800">Mô tả nhanh mong muốn của bạn</label>
+                  <textarea id="message" name="message" rows="3" class="w-full rounded-lg border px-3 py-2 text-sm placeholder-slate-500 focus:border-emerald-500 focus:outline-none focus:ring-1 focus:ring-emerald-500 border-slate-300 bg-slate-50/70 text-slate-900" placeholder="VD: Muốn làm khu glamping 10 lều cho nhóm bạn trẻ &amp; gia đình, ưu tiên view hồ, có khu BBQ và hoạt động chèo kayak..."></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <button type="submit" class="inline-flex items-center justify-center rounded-full bg-emerald-500 px-5 py-2.5 text-sm font-medium transition shadow-lg shadow-emerald-500/30 text-slate-50 hover:bg-emerald-600">
+                    Gửi tin cho Vivu 24h
+                  </button>
+                  <p class="text-[11px] text-slate-600">
+                    Bằng cách gửi form, bạn đồng ý để Vivu 24h liên hệ qua điện thoại / Zalo để tư vấn thêm.
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="fixed bottom-4 right-4 flex flex-col items-end gap-2 z-40">
+      <a href="tel:0988123456" class="inline-flex items-center gap-2 rounded-full bg-emerald-500 px-3 py-2 text-xs font-medium shadow-lg shadow-emerald-500/40 transition text-slate-50 hover:bg-emerald-600">
+        <span class="text-sm">📞</span>
+        <span>Gọi ngay: 0988 123 456</span>
+      </a>
+      <div class="flex gap-2">
+        <a href="#" class="h-9 w-9 rounded-full bg-sky-500 flex items-center justify-center text-sm font-medium shadow-lg shadow-sky-500/40 transition text-slate-50 hover:bg-sky-600" aria-label="Chat Zalo">
+          Z
+        </a>
+        <a href="#" class="h-9 w-9 rounded-full bg-blue-500 flex items-center justify-center text-sm font-medium shadow-lg shadow-blue-500/40 transition text-slate-50 hover:bg-blue-600" aria-label="Chat Messenger">
+          ✉
+        </a>
+      </div>
+    </div>
+
+    <footer class="border-t border-slate-200 bg-slate-50/95">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-10 grid md:grid-cols-4 gap-8 text-[12px] text-slate-700">
+        <div class="md:col-span-2">
+          <div class="flex items-center gap-2 mb-3">
+            <div class="rounded-full border border-emerald-500/50 w-8 h-8 flex items-center justify-center bg-emerald-600/10">
+              <span class="text-sm font-semibold tracking-tight text-emerald-600">V</span>
+            </div>
+            <div>
+              <div class="text-sm font-medium">Vivu 24h Glamping</div>
+              <div class="text-[11px] text-slate-600">Thiết kế – Thi công – Vận hành mô hình du lịch trải nghiệm</div>
+            </div>
+          </div>
+          <p class="text-[12px] mb-3 text-slate-600">
+            Đồng hành cùng các chủ đầu tư SME từ ý tưởng đến những lượt booking đầu tiên. Tập trung vào mô hình glamping, camping, homestay,
+            farmstay, khu trải nghiệm cuối tuần...
+          </p>
+          <p class="text-[12px] text-slate-600">
+            Fanpage: <a href="#" class="text-emerald-700 hover:text-emerald-800">Vivu 24h</a> • Email:
+            <a href="mailto:hello@vivu24h.vn" class="text-emerald-700 hover:text-emerald-800">hello@vivu24h.vn</a>
+          </p>
+        </div>
+
+        <div class="">
+          <h3 class="text-[13px] font-medium mb-2 text-slate-900">Chuyên mục</h3>
+          <ul class="space-y-1.5">
+            <li><a href="#tin-noi-bat" class="hover:text-emerald-700">Tin nổi bật</a></li>
+            <li class=""><a href="#giai-phap-sme" class="hover:text-emerald-700">Giải pháp cho SME</a></li>
+            <li class=""><a href="#goi-dich-vu" class="hover:text-emerald-700">Gói thiết kế &amp; thi công</a></li>
+            
+            
+          </ul>
+        </div>
+
+        <div class="">
+          <h3 class="text-[13px] font-medium mb-2 text-slate-900">Liên hệ</h3>
+          <ul class="space-y-1.5">
+            <li>Hotline: <a href="tel:0988123456" class="text-emerald-700 hover:text-emerald-800">0988 123 456</a></li>
+            <li>Zalo: <a href="#" class="text-emerald-700 hover:text-emerald-800">Chat Zalo</a></li>
+            <li>Messenger: <a href="#" class="text-emerald-700 hover:text-emerald-800">Inbox Fanpage</a></li>
+            
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500">
+          <span>© 2025 Vivu 24h Glamping. Giữ bản quyền nội dung &amp; hình ảnh.</span>
+          <span class="">Website demo giao diện – có thể tích hợp với bất kỳ nền tảng CMS / E-com nào.</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+</body></html>
